@@ -16,7 +16,7 @@ DATA_DIR = Path(os.path.expanduser(os.environ.get("FLUTTER_DATA", REPO_ROOT / "d
 OFF_FREQ_DIR = DATA_DIR / "off_frequency_tests"
 OL_RDM_DIR = OFF_FREQ_DIR / "OL_RDM"                       # six-condition randomized bags + JSON
 JITTER_DIR = OFF_FREQ_DIR / "jitter_freq_sweep"            # uniform jitter at 3/5.5/8/10 Hz
-PHASE_SWEEP_DIR = DATA_DIR / "full_360_phase_test" / "feb24"
+PHASE_SWEEP_DIR = DATA_DIR / "full_360_phase_test" / "phase_sweep"
 TIME_TRACE_DIR = DATA_DIR / "time_trace_no_wind_flutter_control"
 
 OUTPUT_DIR = REPO_ROOT / "output"
