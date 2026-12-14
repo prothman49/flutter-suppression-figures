@@ -18,7 +18,7 @@ The unpacked layout:
     │   ├── 3hz/  8hz/  10hz/        fixed open-loop off-frequency runs (bags/ and json/)
     │   └── jitter_freq_sweep/       UNIFORM_JITTER_{freq}hz_sample*.bag/.json
     ├── full_360_phase_test/
-    │   └── feb24/                   flutter_on_off_phase{deg}_*.json
+    │   └── phase_sweep/                   flutter_on_off_phase{deg}_*.json
     └── time_trace_no_wind_flutter_control/
 
 | Folder | Used by |
@@ -26,7 +26,7 @@ The unpacked layout:
 | `off_frequency_tests/OL_RDM` | fig1, fig3, fig4, fig5 |
 | `off_frequency_tests/3hz`, `8hz`, `10hz` | fig3, fig5 |
 | `off_frequency_tests/jitter_freq_sweep` | fig5 |
-| `full_360_phase_test/feb24` | fig2 |
+| `full_360_phase_test/phase_sweep` | fig2 |
 | `time_trace_no_wind_flutter_control` | fig1 |
 
 To keep the data somewhere else, unpack it there and set `FLUTTER_DATA`:
